@@ -1,1 +1,5 @@
-.venv/\n__pycache__/\n.pytest_cache/\n.ruff_cache/\n*.py[cod]\n.env\n
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
