@@ -1,4 +1,4 @@
-import os123
+import os
 
 import pytest
 
